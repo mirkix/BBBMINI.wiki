@@ -12,5 +12,5 @@
 ** PCB Revision 1.5 with second I2C port, voltage and current sensing.
 
 * Known issues
-** HC-SR03 range in flight less than 1 meter. Under investigation.
+** HC-SR00 range in flight less than 1 meter. Under investigation.
 
