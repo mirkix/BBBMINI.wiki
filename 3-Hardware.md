@@ -1,7 +1,7 @@
 # PCB
 
 # Schematic
-
+[BBBMINI schematic](https://github.com/mirkix/BBBMINI-PCB/blob/master/schematic/bbbmini.pdf)
 # Connector
 
 ## P1 & P2
