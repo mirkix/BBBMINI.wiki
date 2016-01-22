@@ -36,4 +36,7 @@ The process can take 15-30 minutes depending on the speed of your microSD card.
 19. Build Rangefinder firmware: `make`
 20. Install Rangefinder firmware: `sudo make install`
 21. Your BeagleBone Black is now ready to use.
+
+## Prepare your PC (Linux)
+
 ## Config
