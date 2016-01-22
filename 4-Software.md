@@ -1,5 +1,5 @@
 # Software
-## Prepare BeagleBone
+## Prepare your BeagleBone
 How to prepare your BeagleBone to use as BBBMINI.
 
 * Debian 8.2 jessie
