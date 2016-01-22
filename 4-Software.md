@@ -38,5 +38,6 @@ The process can take 15-30 minutes depending on the speed of your microSD card.
 21. Your BeagleBone Black is now ready to use.
 
 ## Prepare your PC (Linux)
+1. Install GIT and cross compiling tools: `sudo apt-get install git gawk g++-arm-linux-gnueabihf`
 
 ## Config
