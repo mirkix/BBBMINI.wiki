@@ -1,0 +1,16 @@
+# Status
+
+* PCB Revision 1.4
+
+* Kernel 4.1.15 LTS
+
+* Last tested ardupilot master code
+
+* Last tested ardupilot dual imu master code
+
+* Current working on
+** PCB Revision 1.5 with second I2C port, voltage and current sensing.
+
+* Known issues
+** HC-SR03 range in flight less than 1 meter. Under investigation.
+
