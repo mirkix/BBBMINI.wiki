@@ -111,8 +111,11 @@
 You can connect a SSD1306 128x64 OLED display to the I2C port of the BBBMINI. 
 
 Display VCC  to BBBMINI 3.3V
+
 Display GND to BBBMINI GND
+
 Display SCA to BBBMINI SCA
+
 Display SCL to BBBMINI SCL
 
 ## Config
