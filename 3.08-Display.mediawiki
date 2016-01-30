@@ -1,0 +1,34 @@
+==Display==
+
+* Armed / disarmed 
+* Prearm check
+* GPS status
+* GPS number of sats
+* EKF status
+
+===Hardware===
+
+You can connect a SSD1306 128x64 OLED display to the I2C port of the BBBMINI. 
+
+{| class="wikitable"
+!colspan="2"|Display connection
+|-
+|'''Display'''
+|'''P15'''
+|-
+|VCC
+|3.3V
+|-
+|GND
+|GND
+|-
+|SCA
+|SCA 
+|-
+|SCL
+|SCL 
+|}
+
+===Config===
+No configuration needed.
+
