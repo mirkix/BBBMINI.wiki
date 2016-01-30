@@ -1,5 +1,7 @@
 ==Display==
 
+[[https://github.com/mirkix/BBBMINI/wiki/images/display.png|Display]]
+
 * Armed / disarmed 
 * Prearm check
 * GPS status
