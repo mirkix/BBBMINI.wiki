@@ -2,7 +2,7 @@
 Item | Version
 --- | ---
 PCB Revision | [1.4](https://github.com/mirkix/BBBMINI-PCB)
-Kernel | 4.1.16 RT LTS
+Kernel | 4.1.17 RT LTS
 Last tested ardupilot master code | [link](https://github.com/mirkix/ardupilot/tree/master)
 Last tested ardupilot dual imu master code | [link](https://github.com/mirkix/ardupilot/tree/master_dual_mpu9250_ak8963)
 
