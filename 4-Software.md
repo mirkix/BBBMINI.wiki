@@ -29,24 +29,43 @@ The process can take 15-30 minutes depending on the speed of your microSD card.
 12. Install RT Kernel: `sudo /opt/scripts/tools/update_kernel.sh --bone-rt-kernel --lts-4_1`
 13. Add BBBMINI DTB: `sudo sed -i 's/#dtb=$/dtb=am335x-boneblack-bbbmini.dtb/' /boot/uEnv.txt`
 14. Adjusting the BBB clock `sudo sed -i 's/GOVERNOR="ondemand"/GOVERNOR="performance"/g' /etc/init.d/cpufrequtils`
-15. Clone overlays: `git clone https://github.com/beagleboard/bb.org-overlays`
-16. Change dir: `cd ./bb.org-overlays`
-17. Update DTC: `./dtc-overlay.sh`
-18. Build and install overlays: `./install.sh`
-19. Reboot system: `sudo reboot`
-20. Login again: `ssh debian@beaglebone`
-21. Clone overlays: `git clone https://github.com/beagleboard/bb.org-overlays`
-22. Change dir: `cd ./bb.org-overlays`
-23. Update DTC: `./dtc-overlay.sh`
-24. Build and install overlays: `./install.sh`
-25. Add ADC DTBO: `sudo sed -i 's/#cape_enable=bone_capemgr.enable_partno=/cape_enable=bone_capemgr.enable_partno=BB-ADC/g' /boot/uEnv.txt`
-26. Reboot system: `sudo reboot`
-27. Login again: `ssh debian@beaglebone`
-28. Get Ardupilot code: `git clone https://github.com/diydrones/ardupilot.git`
-29. Change dir: `cd ardupilot/Tools/Linux_HAL_Essentials/pru/rangefinderpru`
-30. Build Rangefinder firmware: `make`
-31. Install Rangefinder firmware: `sudo make install`
-32. Your BeagleBone is now ready to use.
+15. Reboot system: `sudo reboot`
+16. Login again: `ssh debian@beaglebone`
+17. Clone overlays: `git clone https://github.com/beagleboard/bb.org-overlays`
+18. Change dir: `cd ./bb.org-overlays`
+19. Update DTC: `./dtc-overlay.sh`
+20. Build and install overlays: `./install.sh`
+21. Add ADC DTBO: `sudo sed -i 's/#cape_enable=bone_capemgr.enable_partno=/cape_enable=bone_capemgr.enable_partno=BB-ADC/g' /boot/uEnv.txt`
+22. Reboot system: `sudo reboot`
+23. Login again: `ssh debian@beaglebone`
+24. Clone ArduPilot code: `git clone https://github.com/diydrones/ardupilot.git`
+25. Init submodule: `git submodule init`
+26. Clone submodule: `git submodule update`
+27. Change dir: `cd ardupilot/Tools/Linux_HAL_Essentials/pru/rangefinderpru`
+28. Build Rangefinder firmware: `make`
+29. Install Rangefinder firmware: `sudo make install`
+30. Your BeagleBone is now ready to use.
+
+## Compile ArduPilot native on BeagleBone
+1. `cd ardupilot`
+2. `alias waf="$PWD/modules/waf/waf-light"`
+3. `waf configure --board=bbbmini`
+4. `waf` (take about 1h20m)
+
+ArduCopter:
+
+1. `cd build/bbbmini/bin`
+2. `sudo ./arducopter` (plus parameter) 
+
+ArduPlane:
+
+1. `cd build/bbbmini/bin`
+2. `sudo ./arduplane` (plus parameter) 
+
+ArduRover:
+
+1. `cd build/bbbmini/bin`
+2. `sudo ./ardurover` (plus parameter) 
 
 ## Prepare your PC (Linux)
 1. Install GIT and cross compiling tools: `sudo apt-get install git gawk g++-arm-linux-gnueabihf`
